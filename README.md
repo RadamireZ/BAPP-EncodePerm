@@ -14,6 +14,12 @@ This is useful for probing input filters, WAFs, and inconsistent decoders during
 security testing: the same payload expressed in hundreds of encoding combinations, generated and
 fired automatically.
 
+![EncodePerm tab: request template with marked characters, encoder selection and payload preview](docs/screenshot.png)
+
+**Download:** grab the latest `encodeperm-*.jar` from
+[Releases](https://github.com/RadamireZ/BAPP-EncodePerm/releases/latest), or [build it](#build)
+yourself.
+
 > **Authorised use only.** Only use EncodePerm against systems you own or have explicit written
 > permission to test.
 
@@ -281,10 +287,11 @@ so it is **never bundled** into the extension jar.
 
 ## Install in Burp Suite
 
-1. Build the jar (see above).
+1. Download the jar from [Releases](https://github.com/RadamireZ/BAPP-EncodePerm/releases/latest),
+   or build it (see above).
 2. In Burp: **Extensions** -> **Installed** -> **Add**.
 3. **Extension type:** Java.
-4. **Select file:** the built jar (`build/libs/encodeperm-1.0.0.jar`).
+4. **Select file:** the downloaded jar, or the built one (`build/libs/encodeperm-1.0.0.jar`).
 5. Click **Next**. The output should report the extension loaded with no errors, and an
    **EncodePerm** tab appears.
 
