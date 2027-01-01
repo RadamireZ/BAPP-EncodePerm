@@ -126,7 +126,7 @@ Each maps one character to one representation. Examples shown for `<` and `A`.
 | HTML decimal + TAB terminator | `&#60` + tab | `&#65` + tab |
 | HTML decimal + newline terminator | `&#60` + newline | `&#65` + newline |
 | HTML named entity | `&lt;` | `&#65;` (fallback) |
-| JS/JSON `\uXXXX` | `<` | `A` |
+| JS/JSON `\uXXXX` | `\u003c` | `\u0041` |
 | ES6 `\u{...}` | `\u{3c}` | `\u{41}` |
 | JS `\xXX` | `\x3c` | `\x41` |
 | JS octal `\NNN` | `\74` | `\101` |
